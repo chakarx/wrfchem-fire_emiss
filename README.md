@@ -92,6 +92,7 @@ cp /home/student/wrfchem-course/case/fire_emiss.inp ./
 vim fire_emiss.inp
 ```
 
+## 火源相关input https://www.acom.ucar.edu/Data/fire/这个网站可以现在FINN.TXT文件，植被数据在同一页面底部找到 Gridding program - updated June 2020，勾选 fire_emis 和 vegetation data files 两项，然后在页底提交下载申请。
 按下列内容设置控制文件。
 
 ```fortran
